@@ -1,0 +1,5 @@
+{
+  "name": "FinSight AI",
+  "description": "A comprehensive personalized finance dashboard powered by Gemini to manage credit cards, loans, investments, and savings with AI-driven expense predictions.",
+  "requestFramePermissions": []
+}
